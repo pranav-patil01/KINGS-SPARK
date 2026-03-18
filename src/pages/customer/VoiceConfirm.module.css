@@ -1,0 +1,108 @@
+.page { min-height: 100dvh; background: var(--bg); }
+
+.header {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(10,10,10,0.96); backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border); padding: 14px 16px;
+  display: flex; align-items: center; gap: 14px;
+}
+.backBtn {
+  width: 38px; height: 38px; border-radius: 10px;
+  background: var(--bg3); border: 1px solid var(--border2);
+  color: var(--text2); font-size: 16px; display: flex;
+  align-items: center; justify-content: center;
+}
+.title h1 { font-family: var(--font-food); font-size: 22px; font-weight: 700; }
+
+.content {
+  padding: 24px 16px 40px; max-width: 520px; margin: 0 auto;
+  display: flex; flex-direction: column; gap: 20px;
+}
+
+/* Voice Orb */
+.voiceSection { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 8px 0; }
+
+.voiceOrb {
+  width: 100px; height: 100px; border-radius: 50%;
+  background: rgba(212,168,71,0.15);
+  border: 2px solid rgba(212,168,71,0.5);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 40px; position: relative; overflow: visible;
+  transition: all 0.3s; cursor: pointer;
+}
+.voiceOrbActive {
+  background: rgba(212,168,71,0.25) !important;
+  border-color: var(--accent) !important;
+  animation: voicePulse 1.4s ease-in-out infinite;
+}
+.voiceOrbActive .voiceIcon { animation: pulse 0.8s ease-in-out infinite; }
+
+.voiceRing1, .voiceRing2 {
+  position: absolute; inset: -8px; border-radius: 50%;
+  border: 2px solid rgba(212,168,71,0.3);
+  animation: ping 1.5s cubic-bezier(0,0,0.2,1) infinite;
+}
+.voiceRing2 { inset: -16px; animation-delay: 0.5s; opacity: 0.5; }
+
+.voiceStatus { font-size: 14px; font-weight: 500; color: var(--accent); }
+.voiceHint { font-size: 12px; color: var(--text3); }
+
+/* Speech card */
+.speechCard {
+  background: var(--bg2); border: 1px solid var(--border);
+  border-radius: 16px; padding: 18px; position: relative;
+}
+.speechQuote {
+  font-family: var(--font-food); font-size: 60px; color: var(--accent);
+  opacity: 0.25; line-height: 0.7; margin-bottom: 4px;
+}
+.speechText {
+  font-size: 15px; color: var(--text); line-height: 1.6;
+  font-style: italic;
+}
+
+/* Summary */
+.summaryCard {
+  background: var(--bg2); border: 1px solid var(--border);
+  border-radius: 16px; padding: 16px;
+}
+.summaryTitle {
+  font-family: var(--font-food); font-size: 18px; font-weight: 600;
+  margin-bottom: 12px; color: var(--text);
+}
+.summaryRow {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 14px; padding: 5px 0;
+}
+.summaryQty {
+  background: var(--bg3); border: 1px solid var(--border);
+  padding: 1px 8px; border-radius: 6px; font-size: 12px;
+  color: var(--text3); flex-shrink: 0;
+}
+.summaryName { flex: 1; color: var(--text2); }
+.summarySize { color: var(--text3); font-size: 12px; }
+.summaryAmt { color: var(--accent); font-weight: 500; }
+.summaryLabel { flex: 1; color: var(--text2); }
+.summaryDivider { height: 1px; background: var(--border); margin: 8px 0; }
+.summaryTotal {
+  font-size: 16px; font-weight: 700; padding-top: 6px !important;
+}
+.summaryTotal span:last-child { color: var(--accent); }
+
+/* Actions */
+.actions { display: flex; gap: 12px; }
+.editBtn {
+  flex: 1; padding: 14px; border-radius: 14px;
+  background: var(--bg3); border: 1px solid var(--border);
+  color: var(--text2); font-size: 14px; transition: background 0.2s;
+}
+.editBtn:hover { background: var(--bg4); }
+.confirmBtn {
+  flex: 2; padding: 14px; border-radius: 14px;
+  background: var(--accent); color: #1a0f00; border: none;
+  font-size: 15px; font-weight: 700;
+  box-shadow: 0 4px 20px rgba(212,168,71,0.35);
+  transition: all 0.2s;
+}
+.confirmBtn:hover:not(:disabled) { filter: brightness(1.1); transform: translateY(-1px); }
+.confirmBtn:disabled { opacity: 0.6; }

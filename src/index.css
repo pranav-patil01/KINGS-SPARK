@@ -1,0 +1,211 @@
+/* ─── THEME VARIABLES ─────────────────────────────────── */
+:root {
+  --font-food: 'Cormorant Garamond', Georgia, serif;
+  --font-ui:   'DM Sans', 'Noto Sans Devanagari', sans-serif;
+}
+
+/* THEME: kings-spark (DEFAULT) — deep black, electric gold-amber spark */
+[data-theme="kings-spark"] {
+  --bg:      #080609;
+  --bg2:     #0f0d14;
+  --bg3:     #17141f;
+  --bg4:     #201c2a;
+  --border:  rgba(255,220,80,0.08);
+  --border2: rgba(255,220,80,0.18);
+  --accent:  #f5c518;
+  --accent2: #ffe066;
+  --text:    #fdf6e3;
+  --text2:   #b8a87a;
+  --text3:   #5e5240;
+  --green:   #50c878;
+  --red:     #e05555;
+  --bar-bg:  #080609;
+  --bar-accent: #c49a00;
+}
+
+/* THEME: dark-gold */
+[data-theme="dark-gold"] {
+  --bg:      #0a0a0a;
+  --bg2:     #111;
+  --bg3:     #181818;
+  --bg4:     #222;
+  --border:  rgba(255,255,255,0.07);
+  --border2: rgba(255,255,255,0.14);
+  --accent:  #d4a847;
+  --accent2: #f0c060;
+  --text:    #f0ebe0;
+  --text2:   #a09888;
+  --text3:   #5a5248;
+  --green:   #4caf50;
+  --red:     #e57373;
+  --bar-bg:  #1a0f00;
+  --bar-accent: #8b5e1a;
+}
+
+/* THEME: forest-green */
+[data-theme="forest"] {
+  --bg:      #071310;
+  --bg2:     #0d1f1b;
+  --bg3:     #112820;
+  --bg4:     #183328;
+  --border:  rgba(255,255,255,0.07);
+  --border2: rgba(255,255,255,0.14);
+  --accent:  #4caf50;
+  --accent2: #81c784;
+  --text:    #e8f5e9;
+  --text2:   #81c784;
+  --text3:   #4a7c50;
+  --green:   #66bb6a;
+  --red:     #ef5350;
+  --bar-bg:  #071310;
+  --bar-accent: #2e7d32;
+}
+
+/* THEME: royal-blue */
+[data-theme="royal"] {
+  --bg:      #070d1a;
+  --bg2:     #0d1630;
+  --bg3:     #121e3a;
+  --bg4:     #1a2850;
+  --border:  rgba(255,255,255,0.08);
+  --border2: rgba(255,255,255,0.16);
+  --accent:  #6c8fff;
+  --accent2: #99b3ff;
+  --text:    #e8eeff;
+  --text2:   #8899cc;
+  --text3:   #445580;
+  --green:   #4caf50;
+  --red:     #ef5350;
+  --bar-bg:  #050b18;
+  --bar-accent: #3d5afe;
+}
+
+/* THEME: rose-cafe */
+[data-theme="rose"] {
+  --bg:      #120810;
+  --bg2:     #1e0f18;
+  --bg3:     #281520;
+  --bg4:     #341a2a;
+  --border:  rgba(255,255,255,0.07);
+  --border2: rgba(255,255,255,0.14);
+  --accent:  #f06292;
+  --accent2: #f8bbd0;
+  --text:    #fce4ec;
+  --text2:   #f48fb1;
+  --text3:   #7b4a5e;
+  --green:   #66bb6a;
+  --red:     #e57373;
+  --bar-bg:  #120810;
+  --bar-accent: #c2185b;
+}
+
+/* THEME: bar-night (for beer bar) */
+[data-theme="bar-night"] {
+  --bg:      #060508;
+  --bg2:     #0e0b12;
+  --bg3:     #16121c;
+  --bg4:     #1e1826;
+  --border:  rgba(255,255,255,0.06);
+  --border2: rgba(255,255,255,0.12);
+  --accent:  #f5a623;
+  --accent2: #ffc65c;
+  --text:    #f5f0ff;
+  --text2:   #9e8fbf;
+  --text3:   #5a4d70;
+  --green:   #56cf7a;
+  --red:     #e05c5c;
+  --bar-bg:  #060508;
+  --bar-accent: #b07d10;
+}
+
+/* Admin theme (consistent across all) */
+:root {
+  --adm-bg:      #0f1117;
+  --adm-bg2:     #161b27;
+  --adm-bg3:     #1e2535;
+  --adm-accent:  #6c63ff;
+  --adm-accent2: #8b83ff;
+  --adm-green:   #22c55e;
+  --adm-amber:   #f59e0b;
+  --adm-red:     #ef4444;
+  --adm-text:    #e8eaf0;
+  --adm-text2:   #8892a4;
+  --adm-border:  rgba(255,255,255,0.08);
+}
+
+/* ─── RESET ────────────────────────────────────────────── */
+*, *::before, *::after {
+  margin: 0; padding: 0; box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+html { font-size: 16px; scroll-behavior: smooth; }
+body {
+  font-family: var(--font-ui);
+  background: var(--bg, #0a0a0a);
+  color: var(--text, #f0ebe0);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+button { cursor: pointer; font-family: var(--font-ui); border: none; }
+input, textarea, select { font-family: var(--font-ui); }
+img { display: block; }
+a { text-decoration: none; color: inherit; }
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.15); border-radius: 4px; }
+
+/* ─── ANIMATIONS ───────────────────────────────────────── */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(32px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(24px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes bounceIn {
+  0%   { transform: scale(0.3); opacity: 0; }
+  60%  { transform: scale(1.1); }
+  80%  { transform: scale(0.9); }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes pulse {
+  0%,100% { opacity: 1; transform: scale(1); }
+  50%      { opacity: 0.6; transform: scale(0.85); }
+}
+@keyframes ping {
+  75%,100% { transform: scale(1.8); opacity: 0; }
+}
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position:  200% 0; }
+}
+@keyframes bgPulse {
+  from { opacity: 0.6; transform: scale(1); }
+  to   { opacity: 1;   transform: scale(1.05); }
+}
+@keyframes borderPulse {
+  0%,100% { border-color: rgba(245,158,11,0.35); }
+  50%      { border-color: rgba(245,158,11,0.65); }
+}
+@keyframes pour {
+  from { transform: scaleY(0); }
+  to   { transform: scaleY(1); }
+}
+@keyframes voicePulse {
+  0%,100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(212,168,71,0.4); }
+  50%      { transform: scale(1.06); box-shadow: 0 0 0 14px rgba(212,168,71,0); }
+}
+
+/* ─── UTILITY ──────────────────────────────────────────── */
+.skeleton {
+  background: linear-gradient(90deg, var(--bg3) 25%, var(--bg4) 50%, var(--bg3) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 8px;
+}
